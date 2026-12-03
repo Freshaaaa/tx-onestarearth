@@ -14,4 +14,4 @@ No generic "Earth is bad" line, no list of complaints, no third sentence. The en
 
 ## Length
 
-The entry is 162 characters, inside the 250-character gate.
+The entry is 154 characters, inside the 250-character gate.
